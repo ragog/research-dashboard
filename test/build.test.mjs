@@ -1,7 +1,8 @@
 // Checks the build and its parts. Run with: npm test
 //
-// The tests that need a source PDF are skipped when papers/ does not hold it,
-// as on a fresh clone. The others run everywhere.
+// Source files and PDFs are the user's own data and are not in git. The tests
+// that need them use whatever is in data/sources/ and papers/, and are skipped
+// when there is nothing there, as on a fresh clone. The others run everywhere.
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
@@ -22,19 +23,17 @@ const sources = readSources(root);
 const missingPdf = sources.find(s => !s.json?.source?.pdf || !fs.existsSync(path.join(root, s.json.source.pdf)));
 const needsPdfs = { skip: !sources.length ? 'no source files' : missingPdf ? `no PDF for ${missingPdf.file} in papers/` : false };
 
-// Records each coded source is expected to yield. Add a line with each new source.
-const EXPECTED_RECORDS = { 'rubio-fernandez-2019': 30 };
-
 const clone = v => JSON.parse(JSON.stringify(v));
-const rubio = () => clone(sources.find(s => s.id === 'rubio-fernandez-2019'));
+// A copy of the first local source file, for tests that change one.
+const anySource = () => clone(sources[0]);
 
 test('npm run build-data succeeds and writes complete data', needsPdfs, () => {
   const run = spawnSync(process.execPath, ['scripts/build-data.mjs'], { cwd: root, encoding: 'utf8' });
   assert.equal(run.status, 0, run.stderr);
   const data = JSON.parse(fs.readFileSync(path.join(root, 'data/studies.json'), 'utf8'));
 
-  for (const [id, n] of Object.entries(EXPECTED_RECORDS)) {
-    assert.equal(data.experiments.filter(e => e.source === id).length, n, `records from ${id}`);
+  for (const s of sources) {
+    assert.equal(data.experiments.filter(e => e.source === s.id).length, s.json.experiments.length, `every coded experiment of ${s.id} is in the output`);
   }
   assert.equal(new Set(data.experiments.map(e => e.id)).size, data.experiments.length, 'experiment ids are unique');
 
@@ -61,13 +60,14 @@ test('npm run build-data succeeds and writes complete data', needsPdfs, () => {
 });
 
 test('the build fails and lists the passage when a quote is not in the PDF', needsPdfs, async () => {
-  const s = rubio();
-  s.json.passages.corpus.quote = 'A sentence that the paper does not contain';
+  const s = anySource();
+  const [key, passage] = Object.entries(s.json.passages)[0];
+  passage.quote = 'A sentence that the paper does not contain';
   const { data, problems } = await build(root, [s]);
   assert.equal(data, undefined);
   assert.equal(problems.length, 1);
   assert.match(problems[0].title, /1 of \d+ passages were not found/);
-  assert.match(problems[0].lines[0], /corpus, p\.2: A sentence that the paper does not contain/);
+  assert.ok(problems[0].lines[0].startsWith(`${key}, p.${passage.page}: A sentence that the paper does not contain`), problems[0].lines[0]);
 });
 
 test('npm run pdf-text prints the page text the build searches', needsPdfs, () => {
@@ -89,9 +89,9 @@ test('"after" anchors pick the right one of several identical texts', () => {
 });
 
 test('the validator rejects what the format does not allow', { skip: !sources.length && 'no source files' }, () => {
-  const base = rubio().json;
-  assert.deepEqual(validateSource(base, 'rubio-fernandez-2019'), []);
-  const errorsAfter = change => { const s = clone(base); change(s); return validateSource(s, 'rubio-fernandez-2019').join('\n'); };
+  const { id, json: base } = anySource();
+  assert.deepEqual(validateSource(base, id), []);
+  const errorsAfter = change => { const s = clone(base); change(s); return validateSource(s, id).join('\n'); };
 
   assert.match(errorsAfter(s => { s.experiments[0].paradigm = 'Looking game'; }), /paradigm: must be one of/);
   assert.match(errorsAfter(s => { s.experiments[0].fields[0].evidence = []; }), /a value needs at least one passage/);
@@ -100,7 +100,9 @@ test('the validator rejects what the format does not allow', { skip: !sources.le
   assert.match(errorsAfter(s => { s.passages.extra = { page: 1, quote: 'Never cited' }; }), /not cited by any value: extra/);
   assert.match(errorsAfter(s => { s.source.id = 'other'; }), /must equal the file name/);
   assert.match(errorsAfter(s => { s.source.pdf = '../secret.pdf'; }), /directly inside papers/);
-  assert.match(errorsAfter(s => { s.experiments.find(e => e.tests).tests.fb[0].p = 0.01; }), /unknown key "p"/);
+  if (base.experiments.some(e => e.tests?.fb?.length)) {
+    assert.match(errorsAfter(s => { s.experiments.find(e => e.tests?.fb?.length).tests.fb[0].p = 0.01; }), /unknown key "p"/);
+  }
 });
 
 test('p values and their formatting', () => {

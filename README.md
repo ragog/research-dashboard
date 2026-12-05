@@ -10,6 +10,83 @@ Every value in the database carries its evidence. Click a value and the dashboar
 
 It runs locally in a browser. It is plain HTML and JavaScript, with no framework and no build step.
 
+## Getting started
+
+Follow these steps in order. They take you from nothing installed to your own paper showing in the dashboard.
+
+### What you need first
+
+| You need | Why | Check it is there |
+|---|---|---|
+| [Node.js](https://nodejs.org) 22.13 or newer | Runs the dashboard and the build | `node --version` |
+| [Git](https://git-scm.com) | Downloads this project | `git --version` |
+| A current web browser | Shows the dashboard | Chrome, Edge, Firefox or Safari |
+| [Claude Code](https://claude.com/claude-code), signed in with your Claude subscription | Reads a paper and codes it. Only needed to add papers. | `claude --version` |
+| The PDF of each paper you want to add | The source of the data and of every highlight | It must have real text, not scanned images |
+
+You can run steps 1 to 3 without Claude Code. It is only needed from step 4.
+
+No API key is needed. Adding a paper uses the Claude Code you already have, under your subscription and its usage limits.
+
+### 1. Download the project and install it
+
+```
+git clone https://github.com/ragog/research-dashboard.git
+cd research-dashboard
+npm install
+```
+
+### 2. Start the dashboard
+
+```
+npm start
+```
+
+Leave this running. To stop it later, press Ctrl+C in that terminal.
+
+### 3. Open it
+
+Go to http://localhost:4173 in your browser.
+
+You will see a small example dataset under a banner that says so. Everything in it is made up. It is there so you can try the filters, charts and record view before adding anything.
+
+### 4. Add your first paper
+
+Copy the PDF into the `papers/` folder. Create the folder if it is not there. Give the file a short name without spaces, for example `papers/smith-2020.pdf`.
+
+### 5. Let Claude Code read the paper
+
+Open a second terminal in the project folder and start Claude Code:
+
+```
+claude
+```
+
+Then type this inside Claude Code, with your own file name:
+
+```
+/ingest papers/smith-2020.pdf
+```
+
+Claude reads the PDF, writes one file in `data/sources/`, and checks every quoted passage against the PDF. It repeats until the check passes, then prints a short report. Read the report. It lists anything a person should look at first.
+
+### 6. See your data
+
+Reload the browser page. Your paper replaces the example data, and the banner goes away.
+
+Click an experiment, then any value, to see the passage it came from highlighted in the PDF.
+
+### If something goes wrong
+
+| What you see | What to do |
+|---|---|
+| `npm install` or `npm start` reports a syntax or engine error | Your Node.js is too old. Install 22.13 or newer. |
+| "address already in use" on `npm start` | Another program uses the port. Run `PORT=8080 npm start` and open http://localhost:8080. |
+| "the source PDF is missing" from the build | A file in `data/sources/` has no matching PDF in `papers/`. Put the PDF back, or remove that file. |
+| The dashboard still shows example data | The build did not pass. Run `npm run build-data` and read its message. |
+| `/ingest` is not recognised | Start `claude` from inside the project folder, not from another one. |
+| `/ingest` says the PDF has no text | The PDF is a scan. It needs text recognition before it can be used. |
+
 ## How it works
 
 There are two separate stages. Keeping them apart is the main design idea.
@@ -21,22 +98,9 @@ There are two separate stages. Keeping them apart is the main design idea.
 
 This means a value can only reach the dashboard if its quoted passage really exists in the PDF.
 
-## Quick start
+## What a fresh clone shows
 
-You need [Node.js](https://nodejs.org) 20 or newer.
-
-```
-npm install
-npm start
-```
-
-Then open http://localhost:4173.
-
-### What a fresh clone shows
-
-Data is not stored in this repository. Neither the source PDFs in `papers/` nor the generated `data/studies.json` are committed. Both are ignored by git, so your own data stays on your machine.
-
-The coding of a source, in `data/sources/`, is committed. It becomes dashboard data only when it is built against its PDF, which you have to supply.
+Data is not stored in this repository. The source PDFs in `papers/`, the coding of each paper in `data/sources/` and the generated `data/studies.json` are all ignored by git, so your own data stays on your machine.
 
 A fresh clone therefore has no data of its own. So that you can see the dashboard working straight away, it shows a small example dataset instead, under a banner that says so.
 
@@ -72,19 +136,7 @@ If the example file is also missing, the overview and the "Source paper" tab sho
 
 After `npm run build-data`, reload the browser page. The server does not need a restart.
 
-`npm test` needs no extra packages. The browser part uses a Chrome or Chromium already on the machine and is skipped if there is none. Set `CHROME_PATH` to point at one. The parts that read a PDF are skipped if the PDF is not in `papers/`.
-
-## What the included coding covers
-
-The repository ships no PDFs and no generated data, but `data/sources/rubio-fernandez-2019.json` holds the coding of one source. With that paper at `papers/rubio-fernandez-2019.pdf`, `npm run build-data` produces 30 experiment records from 15 papers on false-belief reasoning using the violation-of-expectation paradigm.
-
-All of them come from one secondary source: Rubio-Fernández (2019), *Publication standards in infancy research*, Infant Behavior and Development, 54, 177–188. Three things follow from that:
-
-- Evidence highlights point into that review, not into the 15 original papers.
-- Coverage is uneven. The review gives test statistics only for studies with non-standard criteria, and sample sizes for one study.
-- No record has been reviewed by a person yet. Each value is marked "Not yet reviewed".
-
-The p values shown are computed by the dashboard from the F and t statistics the review lists.
+`npm test` needs no extra packages. The browser part uses a Chrome or Chromium already on the machine and is skipped if there is none. Set `CHROME_PATH` to point at one. The parts that need a coded paper use whatever is in `data/sources/` and `papers/`, and are skipped on a fresh clone that has none.
 
 ## Adding to the data
 
@@ -97,7 +149,7 @@ The p values shown are computed by the dashboard from the F and t statistics the
 
 ### Where the coding lives
 
-Each source PDF has one source file, `data/sources/<source-id>.json`. It is plain JSON: the values coded from that PDF, and for each value the page and the passage as printed. These files are written by the `/ingest` command or by hand, and they are committed.
+Each source PDF has one source file, `data/sources/<source-id>.json`. It is plain JSON: the values coded from that PDF, and for each value the page and the passage as printed. These files are written by the `/ingest` command or by hand. They are your own data and are ignored by git.
 
 The format, its rules and its fixed vocabulary are described in [docs/source-format.md](docs/source-format.md). In short:
 
@@ -238,7 +290,7 @@ Step 4 is not built yet. Until it is, every value appears in the dashboard as "N
 | `shared/vocabulary.js` | Fixed vocabulary, filter list and band edges. Used by the build and the dashboard. |
 | `shared/format.js` | How statistics and p values are printed. Used by both. |
 | `shared/filters.js` | Filter logic, free of the page so it can be tested |
-| `data/sources/<source-id>.json` | The coding of one source PDF. Written by `/ingest` or by hand. Committed. |
+| `data/sources/<source-id>.json` | The coding of one source PDF. Written by `/ingest` or by hand. Not in git. |
 | `.claude/skills/ingest/SKILL.md` | The `/ingest` command: the step-by-step procedure Claude Code follows to code a paper |
 | `data/studies.json` | The database the dashboard reads. Generated. Not in git. |
 | `data/example.json` | Made-up example data, shown when there is no `data/studies.json`. Hand-written. Committed. |

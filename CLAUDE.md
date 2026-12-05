@@ -20,6 +20,7 @@ Every value in the database must carry evidence: the page number and the passage
 - One source PDF has one source file. Ingesting a paper again updates its file. Never create a second file for the same paper.
 - `data/studies.json` is generated. Never edit it by hand. Change the source file and rebuild.
 - The build is generic. Never put anything about one paper into `scripts/`.
+- Source files in `data/sources/` are the user's own data and are ignored by git, like `data/studies.json`. Do not commit them or weaken that ignore rule.
 - `papers/` holds source PDFs and is never committed. Do not add PDFs or long excerpts of them anywhere else in the repository.
 - New values enter as `"status": "unreviewed"`. Only a person marks a value as reviewed. Never change a value a person has marked as reviewed. Report it instead.
 - Use the existing vocabulary for paradigm, measure, parameters and result categories. It is fixed in `shared/vocabulary.js`, and the build rejects other terms. Reuse an existing term before adding a new one, and say so when you add one.

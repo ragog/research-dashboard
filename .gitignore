@@ -7,5 +7,8 @@ data/*
 !data/.gitkeep
 # The made-up example dataset is hand-written and committed.
 !data/example.json
-# The coding of each source is written by hand or by a coding agent and committed.
+# The coding of each source is the user's own data and stays out of git too.
+# Only the empty folder is kept.
 !data/sources/
+data/sources/*
+!data/sources/.gitkeep
