@@ -1,0 +1,14 @@
+{
+  "name": "research-dashboard",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "build-data": "node scripts/build-data.mjs",
+    "pdf-text": "node scripts/pdf-text.mjs",
+    "test": "node --test --test-concurrency=1 test/build.test.mjs test/dashboard.test.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}

@@ -1,0 +1,1280 @@
+{
+ "example": true,
+ "notice": "Example data. Every paper, author, value, statistic and quoted passage in this file is made up to show how the dashboard works. Nothing here is a research finding. The file is written by hand and is never touched by npm run build-data.",
+ "sources": [
+  {
+   "id": "example-placeholder-sample-2099",
+   "kind": "review",
+   "citation": "Placeholder, P., & Sample, S. (2099). A made-up review of invented looking-time experiments. Journal of Example Data (fictional), 1, 1–5.",
+   "short": "Placeholder & Sample (2099)",
+   "doi": null,
+   "pdf": null,
+   "pages": 5,
+   "fields": [
+    {
+     "group": "Contents of the made-up review",
+     "label": "Scope of the review",
+     "value": "6 invented experiments from 3 papers that do not exist",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Contents of the made-up review",
+     "label": "Standard end-of-trial criteria",
+     "value": "Used by 2 of the 6 invented experiments",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p2"
+     ]
+    },
+    {
+     "group": "Contents of the made-up review",
+     "label": "Justification of criteria",
+     "value": "One invented paper explains its criteria, one does not",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p3"
+     ]
+    },
+    {
+     "group": "Contents of the made-up review",
+     "label": "Replication",
+     "value": "One invented replication attempt, which failed",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p4"
+     ]
+    }
+   ]
+  }
+ ],
+ "passages": {
+  "example-placeholder-sample-2099:p1": {
+   "source": "example-placeholder-sample-2099",
+   "page": 1,
+   "quote": "This made-up review covers six invented violation-of-expectation experiments on false-belief reasoning, taken from three papers that do not exist.",
+   "where": "Page 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p2": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Table 1. Invented experiments that use the standard twofold criterion.",
+   "where": "Page 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p3": {
+   "source": "example-placeholder-sample-2099",
+   "page": 4,
+   "quote": "Demo et al. (2094) explain in a footnote that their criteria were set through piloting.",
+   "where": "Page 4",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p4": {
+   "source": "example-placeholder-sample-2099",
+   "page": 5,
+   "quote": "Lorem and Ipsum (2097, Experiment 1) repeated Experiment 1 of Example and Sample (2091) and did not find the original effect.",
+   "where": "Page 5",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p5": {
+   "source": "example-placeholder-sample-2099",
+   "page": 1,
+   "quote": "In every invented experiment the dependent measure is total looking time at the final scene.",
+   "where": "Page 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p6": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Example and Sample (2091) 1 10 5 familiarization 1 test – 2 60",
+   "where": "Table 1, Example and Sample (2091), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p7": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Unless noted otherwise, the final scene was paused while looking times were recorded.",
+   "where": "Page 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p8": {
+   "source": "example-placeholder-sample-2099",
+   "page": 4,
+   "quote": "Example and Sample (2091) tested 24 infants in each experiment.",
+   "where": "Page 4",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p9": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Example and Sample (2091) 1 t(23) = 2.90 no difference predicted",
+   "where": "Table 3, Example and Sample (2091), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p10": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Example and Sample (2091) 2 10.5 5 familiarization 1 test – 2 60",
+   "where": "Table 1, Example and Sample (2091), Experiment 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p11": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Example and Sample (2091) 2 t(23) = 2.31 no difference predicted",
+   "where": "Table 3, Example and Sample (2091), Experiment 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p12": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Table 2. Invented experiments that use other criteria.",
+   "where": "Page 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p13": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Demo et al. (2094) 1 15 4 familiarization 1 test 5 1 30",
+   "where": "Table 2, Demo et al. (2094), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p14": {
+   "source": "example-placeholder-sample-2099",
+   "page": 4,
+   "quote": "Demo et al. (2094) tested 32 infants in Experiment 1.",
+   "where": "Page 4",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p15": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Demo et al. (2094) 1 F(1,30) = 9.12 F(1,30) = 4.40",
+   "where": "Table 3, Demo et al. (2094), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p16": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Demo et al. (2094) 2 19 4 familiarization 1 test 8 2 40",
+   "where": "Table 2, Demo et al. (2094), Experiment 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p17": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "In Demo et al. (2094, Experiment 2) and Lorem and Ipsum (2097, Experiment 1) the last action was looped instead.",
+   "where": "Page 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p18": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Demo et al. (2094) 2 F(1,28) = 5.10 F(1,28) = 1.20",
+   "where": "Table 3, Demo et al. (2094), Experiment 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p19": {
+   "source": "example-placeholder-sample-2099",
+   "page": 4,
+   "quote": "Lorem and Ipsum (2097, Experiment 1) used a fixed window of 20 consecutive seconds, with no minimum looking time and no look-away criterion.",
+   "where": "Page 4",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p20": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Lorem and Ipsum (2097) 1 25 3 familiarization 1 test – – 20",
+   "where": "Table 2, Lorem and Ipsum (2097), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p21": {
+   "source": "example-placeholder-sample-2099",
+   "page": 4,
+   "quote": "Lorem and Ipsum (2097) offer no reason for their choice of criteria.",
+   "where": "Page 4",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p22": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Lorem and Ipsum (2097) 1 F(1,36) = 2.05 not reported",
+   "where": "Table 3, Lorem and Ipsum (2097), Experiment 1",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p23": {
+   "source": "example-placeholder-sample-2099",
+   "page": 2,
+   "quote": "Lorem and Ipsum (2097) 2 13 3 familiarization 1 test 3 1.5 45",
+   "where": "Table 2, Lorem and Ipsum (2097), Experiment 2",
+   "rects": []
+  },
+  "example-placeholder-sample-2099:p24": {
+   "source": "example-placeholder-sample-2099",
+   "page": 3,
+   "quote": "Lorem and Ipsum (2097) 2 not reported not applicable",
+   "where": "Table 3, Lorem and Ipsum (2097), Experiment 2",
+   "rects": []
+  }
+ },
+ "experiments": [
+  {
+   "id": "example-sample-2091-e1",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Example & Sample (2091)",
+   "title": "A made-up study of where the toy went",
+   "journal": "Journal of Example Data (fictional)",
+   "year": 2091,
+   "exp": "1",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 10,
+   "ageBand": "Under 12 months",
+   "paramSet": "Standard twofold criterion",
+   "minLook": null,
+   "maxAway": 2,
+   "maxLook": 60,
+   "minLookBand": "None",
+   "awayBand": "2 s (standard)",
+   "minLookText": "None",
+   "maxAwayText": "2 s",
+   "maxLookText": "60 s",
+   "finalScene": "Paused",
+   "justification": "Not applicable (standard)",
+   "fbResult": "Significant (p < .05)",
+   "tbResult": "No difference predicted",
+   "fbTests": [
+    {
+     "kind": "stat",
+     "stat": "t",
+     "df2": 23,
+     "value": 2.9,
+     "p": 0.008071739098309572
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "null-predicted"
+    }
+   ],
+   "replication": "Failed replication reported",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Standard twofold criterion",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p2"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "5 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p6"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "None",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p6"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "2 s consecutive",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p6"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "60 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p6"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Paused",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p7"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "10 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p6"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "24 infants",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p8"
+     ]
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "t(23) = 2.90, p = .008",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p9"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "No significant difference predicted",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p9"
+     ]
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "Failed replication reported: Lorem & Ipsum (2097)",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "example-sample-2091-e2",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Example & Sample (2091)",
+   "title": "A made-up study of where the toy went",
+   "journal": "Journal of Example Data (fictional)",
+   "year": 2091,
+   "exp": "2",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 10.5,
+   "ageBand": "Under 12 months",
+   "paramSet": "Standard twofold criterion",
+   "minLook": null,
+   "maxAway": 2,
+   "maxLook": 60,
+   "minLookBand": "None",
+   "awayBand": "2 s (standard)",
+   "minLookText": "None",
+   "maxAwayText": "2 s",
+   "maxLookText": "60 s",
+   "finalScene": "Paused",
+   "justification": "Not applicable (standard)",
+   "fbResult": "Significant (p < .05)",
+   "tbResult": "No difference predicted",
+   "fbTests": [
+    {
+     "kind": "stat",
+     "stat": "t",
+     "df2": 23,
+     "value": 2.31,
+     "p": 0.030207889862561413
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "null-predicted"
+    }
+   ],
+   "replication": "None reported in this source",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Standard twofold criterion",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p2"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "5 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p10"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "None",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p10"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "2 s consecutive",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p10"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "60 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p10"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Paused",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p7"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "10.5 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p10"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "24 infants",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p8"
+     ]
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "t(23) = 2.31, p = .030",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p11"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "No significant difference predicted",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p11"
+     ]
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "None reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "id": "example-demo-2094-e1",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Demo, Mock & Fixture (2094)",
+   "title": "An invented test of the hidden puppet",
+   "journal": "Placeholder Quarterly (fictional)",
+   "year": 2094,
+   "exp": "1",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 15,
+   "ageBand": "12 to 17 months",
+   "paramSet": "Variable criteria",
+   "minLook": 5,
+   "maxAway": 1,
+   "maxLook": 30,
+   "minLookBand": "5 to 6 s",
+   "awayBand": "Under 2 s",
+   "minLookText": "5 s",
+   "maxAwayText": "1 s",
+   "maxLookText": "30 s",
+   "finalScene": "Paused",
+   "justification": "Discussed in the paper",
+   "fbResult": "Significant (p < .05)",
+   "tbResult": "Significant (p < .05)",
+   "fbTests": [
+    {
+     "kind": "stat",
+     "stat": "F",
+     "df1": 1,
+     "df2": 30,
+     "value": 9.12,
+     "p": 0.005126029676590667
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "stat",
+     "stat": "F",
+     "df1": 1,
+     "df2": 30,
+     "value": 4.4,
+     "p": 0.0444679286851978
+    }
+   ],
+   "replication": "None reported in this source",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Variable criteria",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p12"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "4 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p13"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "5 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p13"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "1 s consecutive",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p13"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "30 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p13"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Paused",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p7"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Justification for criteria",
+     "value": "Discussed in a footnote, set through piloting",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p3"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "15 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p13"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "32 infants",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p14"
+     ]
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "F(1,30) = 9.12, p = .005",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p15"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "F(1,30) = 4.40, p = .044",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p15"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "None reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "id": "example-demo-2094-e2",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Demo, Mock & Fixture (2094)",
+   "title": "An invented test of the hidden puppet",
+   "journal": "Placeholder Quarterly (fictional)",
+   "year": 2094,
+   "exp": "2",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 19,
+   "ageBand": "18 to 23 months",
+   "paramSet": "Variable criteria",
+   "minLook": 8,
+   "maxAway": 2,
+   "maxLook": 40,
+   "minLookBand": "7 to 15 s",
+   "awayBand": "2 s (standard)",
+   "minLookText": "8 s",
+   "maxAwayText": "2 s",
+   "maxLookText": "40 s",
+   "finalScene": "Last action looped",
+   "justification": "Discussed in the paper",
+   "fbResult": "Significant (p < .05)",
+   "tbResult": "Not significant",
+   "fbTests": [
+    {
+     "kind": "stat",
+     "stat": "F",
+     "df1": 1,
+     "df2": 28,
+     "value": 5.1,
+     "p": 0.03190737741229281
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "stat",
+     "stat": "F",
+     "df1": 1,
+     "df2": 28,
+     "value": 1.2,
+     "p": 0.28265510882277667
+    }
+   ],
+   "replication": "None reported in this source",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Variable criteria",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p12"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "4 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p16"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "8 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p16"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "2 s consecutive",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p16"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "40 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p16"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Last action looped",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p17"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Justification for criteria",
+     "value": "Discussed in a footnote, set through piloting",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p3"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "19 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p16"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "Not reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "F(1,28) = 5.10, p = .032",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p18"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "F(1,28) = 1.20, p = .283",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p18"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "None reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    }
+   ]
+  },
+  {
+   "id": "example-lorem-2097-e1",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Lorem & Ipsum (2097)",
+   "title": "A fictional look at the empty box",
+   "journal": "Annals of Imaginary Findings (fictional)",
+   "year": 2097,
+   "exp": "1",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 25,
+   "ageBand": "24 months and over",
+   "paramSet": "Fixed looking window",
+   "minLook": null,
+   "maxAway": null,
+   "maxLook": 20,
+   "minLookBand": "None",
+   "awayBand": "No look-away criterion",
+   "minLookText": "None",
+   "maxAwayText": "None",
+   "maxLookText": "20 s consecutive",
+   "finalScene": "Last action looped",
+   "justification": "None offered",
+   "fbResult": "Not significant",
+   "tbResult": "Statistic not reported",
+   "fbTests": [
+    {
+     "kind": "stat",
+     "stat": "F",
+     "df1": 1,
+     "df2": 36,
+     "value": 2.05,
+     "p": 0.16083168864115083
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "not-reported"
+    }
+   ],
+   "replication": "Is a replication",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Fixed looking window",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p12",
+      "example-placeholder-sample-2099:p19"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "3 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p20"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "None",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p20"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "None, infants could look away for any length of time",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p20",
+      "example-placeholder-sample-2099:p19"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "20 s consecutive, fixed",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p20",
+      "example-placeholder-sample-2099:p19"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Last action looped",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p17"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Justification for criteria",
+     "value": "None offered",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p21"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "25 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p20"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "Not reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "F(1,36) = 2.05, p = .161",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p22"
+     ],
+     "note": "p value computed by the dashboard from the reported statistic, two-tailed."
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "Individual F statistics not reported",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p22"
+     ]
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "Is a replication of Example & Sample (2091), Experiment 1",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "example-lorem-2097-e2",
+   "source": "example-placeholder-sample-2099",
+   "paper": "Lorem & Ipsum (2097)",
+   "title": "A fictional look at the empty box",
+   "journal": "Annals of Imaginary Findings (fictional)",
+   "year": 2097,
+   "exp": "2",
+   "paradigm": "Violation of expectation",
+   "measure": "Total looking time",
+   "age": 13,
+   "ageBand": "12 to 17 months",
+   "paramSet": "Variable criteria",
+   "minLook": 3,
+   "maxAway": 1.5,
+   "maxLook": 45,
+   "minLookBand": "2 to 4 s",
+   "awayBand": "Under 2 s",
+   "minLookText": "3 s",
+   "maxAwayText": "1.5 s",
+   "maxLookText": "45 s",
+   "finalScene": "Paused",
+   "justification": "None offered",
+   "fbResult": "Statistic not reported",
+   "tbResult": "Not applicable",
+   "fbTests": [
+    {
+     "kind": "not-reported"
+    }
+   ],
+   "tbTests": [
+    {
+     "kind": "na"
+    }
+   ],
+   "replication": "None reported in this source",
+   "fields": [
+    {
+     "group": "Paradigm",
+     "label": "Paradigm",
+     "value": "Violation of expectation",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Paradigm",
+     "label": "Construct tested",
+     "value": "False-belief reasoning",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p1"
+     ]
+    },
+    {
+     "group": "Measures",
+     "label": "Dependent measure",
+     "value": "Total looking time at the final scene",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p5"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "End-of-trial criteria",
+     "value": "Variable criteria",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p12"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Trial sequence",
+     "value": "3 familiarization, 1 test",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p23"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Minimum looking time, test trial",
+     "value": "3 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p23"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum look-away, test trial",
+     "value": "1.5 s consecutive",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p23"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Maximum looking time, test trial",
+     "value": "45 s cumulative",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p23"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Final scene",
+     "value": "Paused",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p7"
+     ]
+    },
+    {
+     "group": "Parameters",
+     "label": "Justification for criteria",
+     "value": "None offered",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p21"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Mean age",
+     "value": "13 months",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p23"
+     ]
+    },
+    {
+     "group": "Participants",
+     "label": "Sample size",
+     "value": "Not reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "False-belief condition, expected vs unexpected",
+     "value": "Individual F statistics not reported",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p24"
+     ]
+    },
+    {
+     "group": "Statistical analysis",
+     "label": "True-belief control, expected vs unexpected",
+     "value": "Not applicable",
+     "status": "unreviewed",
+     "evidence": [
+      "example-placeholder-sample-2099:p24"
+     ]
+    },
+    {
+     "group": "Replication",
+     "label": "Replication status",
+     "value": "None reported in this source",
+     "status": "unreviewed",
+     "evidence": []
+    }
+   ]
+  }
+ ]
+}

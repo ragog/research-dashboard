@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 356" width="1200" height="356" font-family="system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" role="img" aria-labelledby="t d">
+<title id="t">How a paper becomes dashboard content</title>
+<desc id="d">Five ingest steps run once per paper: drop the PDF, extract values and quotes with the /ingest command in Claude Code, verify each quote against the PDF, review by a person (planned), publish to data/studies.json. The dashboard then reads that file with no AI involved.</desc>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#898781"/></marker></defs>
+<rect width="1200" height="356" rx="14" fill="#f9f9f7"/>
+<rect x="22" y="52" width="962" height="256" rx="12" fill="#ffffff" stroke="#e1e0d9"/>
+<text x="36" y="80" font-size="13" font-weight="600" fill="#0b0b0b" letter-spacing=".04em">INGEST</text><text x="98" y="80" font-size="13" fill="#52514e">once per paper, the only stage that uses AI</text>
+<rect x="992" y="52" width="186" height="256" rx="12" fill="#e8f1fd" stroke="#b7d3f6"/>
+<text x="1006" y="80" font-size="13" font-weight="600" fill="#0b0b0b" letter-spacing=".04em">BROWSE</text><text x="1072" y="80" font-size="13" fill="#52514e">any time</text>
+<text x="22" y="32" font-size="17" font-weight="600" fill="#0b0b0b">How a paper becomes dashboard content</text>
+<rect x="36" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<circle cx="63" cy="138" r="12" fill="#2a78d6"/><text x="63" y="143" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">1</text>
+<text x="84" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Drop</text>
+<text x="52" y="174" font-size="12.5" fill="#52514e">Put the paper's PDF</text>
+<text x="52" y="192" font-size="12.5" fill="#52514e">in papers/</text>
+<rect x="52" y="222" width="57" height="22" rx="11" fill="#fdf0dc"/><text x="81" y="237" font-size="12" font-weight="600" fill="#7a4a00" text-anchor="middle">Manual</text>
+<path d="M199 183.0 H225" stroke="#898781" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="230" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<circle cx="257" cy="138" r="12" fill="#2a78d6"/><text x="257" y="143" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">2</text>
+<text x="278" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Extract</text>
+<text x="246" y="174" font-size="12.5" fill="#52514e">/ingest in Claude Code</text>
+<text x="246" y="192" font-size="12.5" fill="#52514e">gives values and quotes</text>
+<rect x="246" y="222" width="50" height="22" rx="11" fill="#e3f4e3"/><text x="271" y="237" font-size="12" font-weight="600" fill="#006300" text-anchor="middle">Built</text>
+<path d="M393 183.0 H419" stroke="#898781" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="424" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<circle cx="451" cy="138" r="12" fill="#2a78d6"/><text x="451" y="143" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">3</text>
+<text x="472" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Verify</text>
+<text x="440" y="174" font-size="12.5" fill="#52514e">Every quote is looked</text>
+<text x="440" y="192" font-size="12.5" fill="#52514e">up in the PDF</text>
+<rect x="440" y="222" width="50" height="22" rx="11" fill="#e3f4e3"/><text x="465" y="237" font-size="12" font-weight="600" fill="#006300" text-anchor="middle">Built</text>
+<path d="M587 183.0 H613" stroke="#898781" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="618" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<circle cx="645" cy="138" r="12" fill="#2a78d6"/><text x="645" y="143" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">4</text>
+<text x="666" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Review</text>
+<text x="634" y="174" font-size="12.5" fill="#52514e">A person accepts,</text>
+<text x="634" y="192" font-size="12.5" fill="#52514e">edits or rejects</text>
+<rect x="634" y="222" width="64" height="22" rx="11" fill="#eeedea"/><text x="666" y="237" font-size="12" font-weight="600" fill="#52514e" text-anchor="middle">Planned</text>
+<path d="M781 183.0 H807" stroke="#898781" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="812" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<circle cx="839" cy="138" r="12" fill="#2a78d6"/><text x="839" y="143" font-size="13" font-weight="600" fill="#fff" text-anchor="middle">5</text>
+<text x="860" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Publish</text>
+<text x="828" y="174" font-size="12.5" fill="#52514e">Accepted values go</text>
+<text x="828" y="192" font-size="12.5" fill="#52514e">to data/studies.json</text>
+<rect x="828" y="222" width="50" height="22" rx="11" fill="#e3f4e3"/><text x="853" y="237" font-size="12" font-weight="600" fill="#006300" text-anchor="middle">Built</text>
+<path d="M975 183.0 H1001" stroke="#898781" stroke-width="2" fill="none" marker-end="url(#a)"/>
+<rect x="1006" y="108" width="158" height="150" rx="10" fill="#fcfcfb" stroke="#c3c2b7"/>
+<text x="1022" y="144" font-size="17" font-weight="600" fill="#0b0b0b">Dashboard</text>
+<text x="1022" y="174" font-size="12.5" fill="#52514e">Filter, compare, open</text>
+<text x="1022" y="192" font-size="12.5" fill="#52514e">highlighted passages</text>
+<rect x="1022" y="222" width="50" height="22" rx="11" fill="#e3f4e3"/><text x="1047" y="237" font-size="12" font-weight="600" fill="#006300" text-anchor="middle">Built</text>
+<text x="503.0" y="280" font-size="12" fill="#52514e" text-anchor="middle">A quote that is not found</text>
+<text x="503.0" y="296" font-size="12" fill="#52514e" text-anchor="middle">can never be published</text>
+<text x="22" y="336" font-size="12" fill="#898781">Step 4 is not built yet, so every value is shown as not yet reviewed. Starting the dashboard never scans PDFs or calls an AI model.</text>
+</svg>

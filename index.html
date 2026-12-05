@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Infant mindreading evidence map</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <strong>Infant mindreading</strong>
+      <span class="sub">Evidence map of experimental studies</span>
+    </div>
+  </div>
+  <nav class="tabs">
+    <a href="#/" id="tab-overview" aria-current="page">Overview</a>
+    <a href="#/source" id="tab-source">Source paper</a>
+  </nav>
+</header>
+<div class="banner" id="banner"></div>
+
+<main id="overview" class="screen">
+  <aside class="rail" aria-label="Filters">
+    <div class="rail-head"><h2>Filters</h2><button class="link" id="reset">Reset</button></div>
+    <div id="facets"></div>
+  </aside>
+  <section class="content">
+    <div class="chips" id="chips"></div>
+    <div class="tiles" id="tiles"></div>
+    <div class="charts">
+      <figure class="card">
+        <figcaption><strong>Where the evidence sits</strong><span>Experiments by mean age and minimum looking time in test trials. Click a cell to filter.</span></figcaption>
+        <div id="heatmap" class="heatmap"></div>
+        <div class="axis-title">Rows: minimum cumulative looking time before a trial can end</div>
+      </figure>
+      <figure class="card">
+        <figcaption><strong>Distribution of p values</strong><span>Planned comparisons of expected vs unexpected outcomes, number of tests per p value band.</span></figcaption>
+        <div class="legend">
+          <span><i style="background:var(--s1)"></i>False-belief condition</span>
+          <span><i style="background:var(--s2)"></i>True-belief control</span>
+        </div>
+        <div id="pchart"></div>
+        <p class="chart-note">p values are computed by the dashboard from the F and t statistics listed in the source, two-tailed.</p>
+      </figure>
+    </div>
+    <div class="source-cards" id="sourcecards"></div>
+    <div class="card table-card">
+      <div class="table-head"><strong>Experiments</strong><span class="muted small" id="tcount"></span><button class="btn" id="csv" style="margin-left:auto">Export CSV</button></div>
+      <table>
+        <thead><tr><th>Study</th><th class="num">Mean age</th><th>End-of-trial criteria</th><th class="num">Min. looking</th><th class="num">Max. look-away</th><th class="num">Max. looking</th><th>False-belief test</th><th>True-belief control</th><th>Replication</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<main id="study" class="screen" hidden>
+  <section class="fields">
+    <a class="back" href="#/">← All experiments</a>
+    <h1 id="s-title"></h1>
+    <p class="muted" id="s-sub"></p>
+    <p class="source-nav" id="s-sources" hidden></p>
+    <p class="hint" id="s-hint"></p>
+    <div id="fieldlist"></div>
+  </section>
+  <section class="viewer">
+    <div class="viewer-bar">
+      <span id="v-name"></span>
+      <span class="pager"><button id="v-prev" aria-label="Previous page">‹</button> Page <b id="v-page">1</b> of <span id="v-pages"></span> <button id="v-next" aria-label="Next page">›</button></span>
+      <span class="pager"><button id="v-out" aria-label="Zoom out">−</button> <span id="v-zoom">100%</span> <button id="v-in" aria-label="Zoom in">+</button></span>
+    </div>
+    <div class="pdf-scroll" id="v-scroll"><div class="pdfpage" id="v-pagebox"><canvas id="v-canvas"></canvas><div id="v-hl"></div></div><div class="viewer-msg" id="v-msg" hidden></div></div>
+  </section>
+</main>
+
+<main id="nodata" class="screen" hidden>
+  <div class="card">
+    <h1 id="n-title">No data yet</h1>
+    <p class="muted" id="n-text"></p>
+    <h2>To add a paper</h2>
+    <ol>
+      <li>Put the PDF in <code>papers/</code>.</li>
+      <li>Add its coding as <code>data/sources/&lt;source-id&gt;.json</code>: each value with its page and exact passage.</li>
+      <li>Run <code>npm run build-data</code>, then reload this page.</li>
+    </ol>
+    <p class="muted">The full steps are under “Adding to the data” in <a href="README.md" target="_blank" rel="noopener">README.md</a>.</p>
+  </div>
+</main>
+
+<div id="tip" class="tip" hidden></div>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

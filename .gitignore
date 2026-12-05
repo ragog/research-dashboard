@@ -1,0 +1,11 @@
+papers/
+.DS_Store
+node_modules/
+
+# Generated and user-supplied data. Each clone builds its own.
+data/*
+!data/.gitkeep
+# The made-up example dataset is hand-written and committed.
+!data/example.json
+# The coding of each source is written by hand or by a coding agent and committed.
+!data/sources/
